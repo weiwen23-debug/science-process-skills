@@ -22,3 +22,5 @@
 .mcq textarea{width:100%;min-height:90px;padding:12px;border:1px solid var(--line);border-radius:8px;font:inherit;resize:vertical}
 .mcq-why{margin-top:13px}
 @media(max-width:480px){.mcq-option{gap:4px;padding:6px}.mcq-choice{padding:5px;gap:6px;font-size:.85rem}.mcq-cross{font-size:.76rem;padding:7px 8px}}
+
+.read-option{display:flex;align-items:flex-start;gap:.6rem;padding:.7rem .85rem;border:1px solid #cddfdb;border-radius:8px;margin:.5rem 0;background:#fff;cursor:pointer}.read-option input{margin-top:.25rem;accent-color:#12666c}.read-option:has(input:checked){border-color:#12666c;background:#eaf4f3}.lab #read-options{margin-bottom:1rem}.hero .button.light{margin-top:.55rem}
